@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .header { text-align: center; border-bottom: 2px solid #333; padding-bottom: 15px; margin-bottom: 20px; }
+        .header h1 { margin: 0; font-size: 20px; }
+        .header p { margin: 5px 0; font-size: 12px; }
+        .invoice-title { color: #d9534f; font-size: 18px; font-weight: bold; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 12px; }
+        table, th, td { border: 1px solid #333; }
+        th, td { padding: 8px; text-align: left; }
+        th { background-color: #f0f0f0; font-weight: bold; }
+        .text-right { text-align: right; }
+        .text-center { text-align: center; }
+        .total-row { background-color: #ffe0e0; font-weight: bold; }
+        .discount-row { color: #5cb85c; }
+        .paid-row { color: #337ab7; }
+        .dues-row { color: #f0ad4e; }
+        .signature { margin-top: 50px; display: flex; justify-content: space-around; page-break-inside: avoid; }
+        .signature div { text-align: center; width: 30%; }
+        .signature-image { max-width: 200px; border: 1px solid #333; padding: 5px; margin: 10px auto; display: block; }
+        .signature-info { font-size: 10px; color: #666; margin-top: 5px; }
+        .footer { text-align: center; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ddd; font-size: 11px; }
+        .signed-badge { 
+            background-color: #28a745; 
+            color: white; 
+            padding: 5px 15px; 
+            border-radius: 5px; 
+            display: inline-block; 
+            font-size: 12px; 
+            font-weight: bold;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ITAL ALU</h1>
+        <p>Vente Aluminium-Accessoirs Inox-Platres-Filasse</p>
+        <p>Tel 663 67 76 17 / 622 15 74 92 / 623 74 77 81</p>
+        <p>Sonfonia Commune de Ratoma - Republique de Guinée</p>
+    </div>
+
+    <div class="invoice-title">Facture #4583</div>
+
+    
+    <table>
+        <tr>
+            <th width="25%">Nom du client:</th>
+            <td width="25%">Mr Mamadou Mouctar Balde</td>
+            <th width="25%">Téléphone:</th>
+            <td width="25%">+224620930223</td>
+        </tr>
+        <tr>
+            <th>Mode de paiement:</th>
+            <td colspan="3">cash</td>
+        </tr>
+        <tr>
+            <th>Date:</th>
+            <td colspan="3">02/06/2026</td>
+        </tr>
+                <tr>
+            <th>Remise:</th>
+            <td colspan="3">1,000.00 GNF</td>
+        </tr>
+                <tr>
+            <th>Montant final:</th>
+            <td colspan="3"><strong>19,320,000.00 GNF</strong></td>
+        </tr>
+                <tr>
+            <th>Payé:</th>
+            <td>19,320,000.00 GNF</td>
+            <th>Reste à payer:</th>
+            <td>0.00 GNF</td>
+        </tr>
+            </table>
+
+    <table>
+        <thead>
+            <tr>
+                <th width="5%" class="text-center">N°</th>
+                <th width="30%">Article</th>
+                <th width="15%">Modèle</th>
+                <th width="10%" class="text-center">Qté</th>
+                <th width="20%" class="text-right">Prix unitaire</th>
+                <th width="20%" class="text-right">Total</th>
+            </tr>
+        </thead>
+        <tbody>
+                    <tr>
+                <td class="text-center">1</td>
+                <td>Cadres alu82-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">9</td>
+                <td class="text-right">295,000.00</td>
+                <td class="text-right">2,655,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">2</td>
+                <td>Ventaux alu82-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">12</td>
+                <td class="text-right">225,000.00</td>
+                <td class="text-right">2,700,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">3</td>
+                <td>Cadre porte-bombe (S)-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">7</td>
+                <td class="text-right">185,000.00</td>
+                <td class="text-right">1,295,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">4</td>
+                <td>Battant portes-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">10</td>
+                <td class="text-right">225,000.00</td>
+                <td class="text-right">2,250,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">5</td>
+                <td>Moustiquaires Senegalais -CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">9</td>
+                <td class="text-right">110,000.00</td>
+                <td class="text-right">990,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">6</td>
+                <td>Chicanes alu82-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">4</td>
+                <td class="text-right">110,000.00</td>
+                <td class="text-right">440,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">7</td>
+                <td>Division portes-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">1</td>
+                <td class="text-right">225,000.00</td>
+                <td class="text-right">225,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">8</td>
+                <td>Montant 3 Rail Bombe-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">3</td>
+                <td class="text-right">260,000.00</td>
+                <td class="text-right">780,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">9</td>
+                <td>Rail 3 Rail Bombe-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">1</td>
+                <td class="text-right">280,000.00</td>
+                <td class="text-right">280,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">10</td>
+                <td>Butees-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">2</td>
+                <td class="text-right">155,000.00</td>
+                <td class="text-right">310,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">11</td>
+                <td>Poignees-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">2</td>
+                <td class="text-right">155,000.00</td>
+                <td class="text-right">310,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">12</td>
+                <td>Ventaux alu 82-NAT</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">15</td>
+                <td class="text-right">170,000.00</td>
+                <td class="text-right">2,550,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">13</td>
+                <td>Chicanes alu 82-NAT</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">5</td>
+                <td class="text-right">95,000.00</td>
+                <td class="text-right">475,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">14</td>
+                <td>Fermetures alu 82</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">40</td>
+                <td class="text-right">12,500.00</td>
+                <td class="text-right">500,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">15</td>
+                <td>Roulettes alu 82</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">96</td>
+                <td class="text-right">3,500.00</td>
+                <td class="text-right">336,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">16</td>
+                <td>Cadre alu 82-NAT</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">11</td>
+                <td class="text-right">265,000.00</td>
+                <td class="text-right">2,915,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">17</td>
+                <td>Roulettes-CHA</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">2</td>
+                <td class="text-right">155,000.00</td>
+                <td class="text-right">310,000.00</td>
+            </tr>
+                <tr>
+            <th colspan="5" class="text-right">Sous-total</th>
+            <th class="text-right">19,321,000.00</th>
+        </tr>
+                <tr class="discount-row">
+            <th colspan="5" class="text-right">Remise</th>
+            <th class="text-right">- 1,000.00</th>
+        </tr>
+                <tr class="total-row">
+            <th colspan="5" class="text-right">TOTAL GÉNÉRAL</th>
+            <th class="text-right">19,320,000.00</th>
+        </tr>
+                <tr class="paid-row">
+            <th colspan="5" class="text-right">Payé</th>
+            <th class="text-right">19,320,000.00</th>
+        </tr>
+                        </tbody>
+    </table>
+
+    <p style="margin-top: 20px;">Merci pour votre achat!</p>
+    <p><small>Cette facture a été générée automatiquement par le système.</small></p>
+
+    <!-- Section Signatures -->
+    <div class="signature">
+        <div>
+            <p><strong>Signature du Vendeur</strong></p>
+            <div style="height: 80px; border-bottom: 1px solid #333; margin: 20px 0;"></div>
+            <p class="signature-info">Date: 02/06/2026</p>
+        </div>
+        <div>
+            <p><strong>Signature du Client</strong></p>
+                            <div style="height: 80px; border-bottom: 1px solid #333; margin: 20px 0;"></div>
+                <p class="signature-info">Date: 02/06/2026</p>
+                    </div>
+        <div>
+            <p><strong>Signature du Chauffeur</strong></p>
+            <div style="height: 80px; border-bottom: 1px solid #333; margin: 20px 0;"></div>
+            <p class="signature-info">Date: 02/06/2026</p>
+        </div>
+    </div>
+
+    
+    <div class="footer">
+        <strong>RCCM GN.TCC.2023.A.14202</strong>
+    </div>
+</body>
+</html>

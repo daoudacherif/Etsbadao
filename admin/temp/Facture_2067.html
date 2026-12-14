@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .header { text-align: center; border-bottom: 2px solid #333; padding-bottom: 15px; margin-bottom: 20px; }
+        .header h1 { margin: 0; font-size: 20px; }
+        .header p { margin: 5px 0; font-size: 12px; }
+        .invoice-title { color: #d9534f; font-size: 18px; font-weight: bold; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 12px; }
+        table, th, td { border: 1px solid #333; }
+        th, td { padding: 8px; text-align: left; }
+        th { background-color: #f0f0f0; font-weight: bold; }
+        .text-right { text-align: right; }
+        .text-center { text-align: center; }
+        .total-row { background-color: #ffe0e0; font-weight: bold; }
+        .discount-row { color: #5cb85c; }
+        .paid-row { color: #337ab7; }
+        .dues-row { color: #f0ad4e; }
+        .signature { margin-top: 50px; display: flex; justify-content: space-around; page-break-inside: avoid; }
+        .signature div { text-align: center; width: 30%; }
+        .signature-image { max-width: 200px; border: 1px solid #333; padding: 5px; margin: 10px auto; display: block; }
+        .signature-info { font-size: 10px; color: #666; margin-top: 5px; }
+        .footer { text-align: center; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ddd; font-size: 11px; }
+        .signed-badge { 
+            background-color: #28a745; 
+            color: white; 
+            padding: 5px 15px; 
+            border-radius: 5px; 
+            display: inline-block; 
+            font-size: 12px; 
+            font-weight: bold;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ITAL ALU</h1>
+        <p>Vente Aluminium-Accessoirs Inox-Platres-Filasse</p>
+        <p>Tel 663 67 76 17 / 622 15 74 92 / 623 74 77 81</p>
+        <p>Sonfonia Commune de Ratoma - Republique de Guinée</p>
+    </div>
+
+    <div class="invoice-title">Facture #2067</div>
+
+        <div style="text-align: center;">
+        <span class="signed-badge">✓ SIGNÉ PAR LE CLIENT</span>
+    </div>
+    
+    <table>
+        <tr>
+            <th width="25%">Nom du client:</th>
+            <td width="25%">MR DRAME</td>
+            <th width="25%">Téléphone:</th>
+            <td width="25%">+224620830332</td>
+        </tr>
+        <tr>
+            <th>Mode de paiement:</th>
+            <td colspan="3">cash</td>
+        </tr>
+        <tr>
+            <th>Date:</th>
+            <td colspan="3">18/03/2026</td>
+        </tr>
+                <tr>
+            <th>Montant final:</th>
+            <td colspan="3"><strong>2,000,000.00 GNF</strong></td>
+        </tr>
+                <tr>
+            <th>Payé:</th>
+            <td>2,000,000.00 GNF</td>
+            <th>Reste à payer:</th>
+            <td>0.00 GNF</td>
+        </tr>
+            </table>
+
+    <table>
+        <thead>
+            <tr>
+                <th width="5%" class="text-center">N°</th>
+                <th width="30%">Article</th>
+                <th width="15%">Modèle</th>
+                <th width="10%" class="text-center">Qté</th>
+                <th width="20%" class="text-right">Prix unitaire</th>
+                <th width="20%" class="text-right">Total</th>
+            </tr>
+        </thead>
+        <tbody>
+                    <tr>
+                <td class="text-center">1</td>
+                <td>Ajustement Retour</td>
+                <td><br />
+<b>Deprecated</b>:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in <b>/home/u132197054/domains/etsitalalu.com/public_html/admin/invoice_pdf.php</b> on line <b>187</b><br />
+</td>
+                <td class="text-center">2</td>
+                <td class="text-right">1,000,000.00</td>
+                <td class="text-right">2,000,000.00</td>
+            </tr>
+                <tr>
+            <th colspan="5" class="text-right">Sous-total</th>
+            <th class="text-right">2,000,000.00</th>
+        </tr>
+                <tr class="total-row">
+            <th colspan="5" class="text-right">TOTAL GÉNÉRAL</th>
+            <th class="text-right">2,000,000.00</th>
+        </tr>
+                <tr class="paid-row">
+            <th colspan="5" class="text-right">Payé</th>
+            <th class="text-right">2,000,000.00</th>
+        </tr>
+                        </tbody>
+    </table>
+
+    <p style="margin-top: 20px;">Merci pour votre achat!</p>
+    <p><small>Cette facture a été générée automatiquement par le système.</small></p>
+
+    <!-- Section Signatures -->
+    <div class="signature">
+        <div>
+            <p><strong>Signature du Vendeur</strong></p>
+            <div style="height: 80px; border-bottom: 1px solid #333; margin: 20px 0;"></div>
+            <p class="signature-info">Date: 18/03/2026</p>
+        </div>
+        <div>
+            <p><strong>Signature du Client</strong></p>
+                            <img src="data:image/png;base64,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Hc0HA7+LzZ2t25QrwkKmCCDQegKMYLXez5wrTk+gXv4HSm9d0t7KMGVlZS1lHSWprtKK6cpMZZbiERiqdIEF2nRiFO8VOlthuo+WuaNFB8s6FAItKkAHq0V/8Fx2KgIeyXD52aRalkendo6lj+bjt/n82gg/hO0OVG4WaxmVroBHrBzX5oo7Wu3+QCGAQOsK0MFq3Z89V169wAdRE0urb6pgCxtpbehQuTPleY9ShXIn6tHow32a+vbUK9FnJrUVeEGHcygEEGhxATpYLf4PgMuvSsAdH1daI1juNG2pbBFle02HKLnlW1TuSPm1Ae5YeernoSgEEEAAgToRoINVJz8ITqMhBVaNzjpMK7kI7+tv8h2l7KYktTVP665VQqfKnykEEEAAgToVoINVpz8YTqshBNaNzrKSW4S7aN/jlYFKeCB9meYXKg8ozyt+AD1MPULVqi801aVTCCCAAAIIINAqAlfrQv2agzdLuOBu2uYAZZTyoOL94vHrHnZVKAQQQACBJhBgBKsJfohcQocJ+O3erhWUoZ/O/fN/NtHHbyoeodrrn1d1elmfPSI1QblEWaRQCCCAAAIIIIBAywvcL4H4KFSx+Ze0vUeqBilpPRivpigEEEAAgXoTYASr3n4inE8jCdyuk91CWaD4eanc2kwLOis3KjcpTysUAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAggggAACCCCAAAIIIIAAAh0j8P/1XI73JpXfxQAAAABJRU5ErkJggg==" 
+                     alt="Signature du client" 
+                     class="signature-image">
+                <p class="signature-info">
+                    Signé électroniquement le: 18/03/2026 à 11:08                </p>
+                <p class="signature-info">
+                    IP: 197.149.245.105                </p>
+                    </div>
+        <div>
+            <p><strong>Signature du Chauffeur</strong></p>
+            <div style="height: 80px; border-bottom: 1px solid #333; margin: 20px 0;"></div>
+            <p class="signature-info">Date: 18/03/2026</p>
+        </div>
+    </div>
+
+        <div style="background-color: #f0f8ff; border: 1px solid #b8daff; padding: 10px; border-radius: 5px; margin-top: 20px; font-size: 11px;">
+        <strong>Note de vérification:</strong> Ce document a été signé électroniquement par le client. 
+        La signature et l'heure de signature peuvent être vérifiées dans notre système.
+    </div>
+    
+    <div class="footer">
+        <strong>RCCM GN.TCC.2023.A.14202</strong>
+    </div>
+</body>
+</html>

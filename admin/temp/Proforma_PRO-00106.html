@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .header { text-align: center; border-bottom: 2px solid #333; padding-bottom: 15px; margin-bottom: 20px; }
+        .header h1 { margin: 0; font-size: 20px; }
+        .header p { margin: 5px 0; font-size: 12px; }
+        .proforma-title { color: #f39c12; font-size: 18px; font-weight: bold; margin: 20px 0; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 12px; }
+        table, th, td { border: 1px solid #333; }
+        th, td { padding: 8px; text-align: left; }
+        th { background-color: #f0f0f0; font-weight: bold; }
+        .text-right { text-align: right; }
+        .text-center { text-align: center; }
+        .total-row { background-color: #ffe0e0; font-weight: bold; }
+        .signature { margin-top: 50px; display: flex; justify-content: space-around; page-break-inside: avoid; }
+        .signature div { text-align: center; width: 45%; }
+        .signature-image { max-width: 200px; border: 1px solid #333; padding: 5px; margin: 10px auto; display: block; }
+        .signature-info { font-size: 10px; color: #666; margin-top: 5px; }
+        .footer { text-align: center; margin-top: 30px; padding-top: 15px; border-top: 1px solid #ddd; font-size: 11px; }
+        .signed-badge { 
+            background-color: #28a745; 
+            color: white; 
+            padding: 5px 15px; 
+            border-radius: 5px; 
+            display: inline-block; 
+            font-size: 12px; 
+            font-weight: bold;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ITAL ALU</h1>
+        <p>Vente Aluminium-Accessoirs Inox-Platres-Filasse</p>
+        <p>Tel 663 67 76 17 / 622 15 74 92 / 623 74 77 81</p>
+        <p>Sonfonia Commune de Ratoma - Republique de Guinée</p>
+    </div>
+
+    <div class="proforma-title">Proforma #PRO-00106</div>
+
+    
+    <table>
+        <tr>
+            <th width="25%">Nom du client:</th>
+            <td width="25%">Mamadou Kenda</td>
+            <th width="25%">Téléphone:</th>
+            <td width="25%">621958432</td>
+        </tr>
+        <tr>
+            <th>Date:</th>
+            <td>13/07/2026</td>
+            <th>Validité:</th>
+            <td>7 jours (expire le 20/07/2026)</td>
+        </tr>
+                <tr>
+            <th>Montant total:</th>
+            <td colspan="3"><strong>9,360,000.00 GNF</strong></td>
+        </tr>
+    </table>
+
+    <table>
+        <thead>
+            <tr>
+                <th width="5%" class="text-center">N°</th>
+                <th width="40%">Article</th>
+                <th width="15%" class="text-center">Qté</th>
+                <th width="20%" class="text-right">Prix unitaire</th>
+                <th width="20%" class="text-right">Total</th>
+            </tr>
+        </thead>
+        <tbody>
+                    <tr>
+                <td class="text-center">1</td>
+                <td>cadre alu82 S-gris</td>
+                <td class="text-center">13</td>
+                <td class="text-right">300,000.00</td>
+                <td class="text-right">3,900,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">2</td>
+                <td>Venteau Alu82 -GRIS</td>
+                <td class="text-center">18</td>
+                <td class="text-right">230,000.00</td>
+                <td class="text-right">4,140,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">3</td>
+                <td>Moustiquaire -GRIS</td>
+                <td class="text-center">8</td>
+                <td class="text-right">110,000.00</td>
+                <td class="text-right">880,000.00</td>
+            </tr>
+                    <tr>
+                <td class="text-center">4</td>
+                <td>Chicane alu82-Gris</td>
+                <td class="text-center">4</td>
+                <td class="text-right">110,000.00</td>
+                <td class="text-right">440,000.00</td>
+            </tr>
+                <tr>
+            <th colspan="4" class="text-right">Sous-total</th>
+            <th class="text-right">9,360,000.00</th>
+        </tr>
+                <tr class="total-row">
+            <th colspan="4" class="text-right">TOTAL GÉNÉRAL</th>
+            <th class="text-right">9,360,000.00</th>
+        </tr>
+        </tbody>
+    </table>
+
+    <p style="margin-top: 20px;">Merci pour votre confiance!</p>
+    <p><small>Cette proforma est valable jusqu'au 20/07/2026.</small></p>
+
+    <!-- Section Signatures -->
+    <div class="signature">
+        <div>
+            <p><strong>Signature du Vendeur</strong></p>
+            <div style="height: 80px; border-bottom: 1px solid #333; margin: 20px 0;"></div>
+            <p class="signature-info">Date: 13/07/2026</p>
+        </div>
+        <div>
+            <p><strong>Signature du Client</strong></p>
+                            <div style="height: 80px; border-bottom: 1px solid #333; margin: 20px 0;"></div>
+                <p class="signature-info">Date: 13/07/2026</p>
+                    </div>
+    </div>
+
+    
+    <div class="footer">
+        <strong>RCCM GN.TCC.2023.A.14202</strong>
+    </div>
+</body>
+</html>

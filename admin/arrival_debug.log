@@ -1,0 +1,12 @@
+[27-Feb-2026 11:36:29 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 3 in /home/u132197054/domains/etsitalalu.com/public_html/admin/arrival_details.php:109
+Stack trace:
+#0 /home/u132197054/domains/etsitalalu.com/public_html/admin/arrival_details.php(109): mysqli_query()
+#1 /home/u132197054/domains/etsitalalu.com/public_html/admin/arrival_details.php(139): getSupplierBalance()
+#2 {main}
+  thrown in /home/u132197054/domains/etsitalalu.com/public_html/admin/arrival_details.php on line 109
+[27-Feb-2026 11:37:49 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '' at line 3 in /home/u132197054/domains/etsitalalu.com/public_html/admin/arrival_details.php:109
+Stack trace:
+#0 /home/u132197054/domains/etsitalalu.com/public_html/admin/arrival_details.php(109): mysqli_query()
+#1 /home/u132197054/domains/etsitalalu.com/public_html/admin/arrival_details.php(139): getSupplierBalance()
+#2 {main}
+  thrown in /home/u132197054/domains/etsitalalu.com/public_html/admin/arrival_details.php on line 109
