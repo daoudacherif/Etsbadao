@@ -265,6 +265,7 @@ if (!$allResults) {
 
   <!-- En-tête impression -->
   <div class="print-header">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
     <h1>INVENTAIRE DES ARTICLES</h1>
     <p>Date d'impression : <?= date('d/m/Y H:i') ?></p>
     <?php if (!empty($dateFrom) || !empty($dateTo)): ?>

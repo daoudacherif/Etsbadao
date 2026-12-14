@@ -527,6 +527,7 @@ $previous_end = date('Y-m-d', strtotime($fdate . " -1 day"));
 
     <!-- En-tête pour l'impression -->
     <div class="print-header">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
       <h2>Système de Gestion d'Inventaire</h2>
       <h3>Rapport de ventes détaillé</h3>
       <p>Période du <?php echo date('d/m/Y', strtotime($fdate)); ?> au <?php echo date('d/m/Y', strtotime($tdate)); ?></p>

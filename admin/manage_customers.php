@@ -685,6 +685,7 @@ $stats = $statsRes ? mysqli_fetch_assoc($statsRes) : [
 
         <!-- En-tête pour l'impression -->
         <div class="print-header">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
             <h1>RÉPERTOIRE DES CLIENTS</h1>
             <p>Date d'impression : <?= date('d/m/Y H:i') ?></p>
             <p>Total clients : <?php echo $totalRecords; ?></p>

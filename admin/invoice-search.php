@@ -457,6 +457,7 @@ if (strlen($_SESSION['imsaid']==0)) {
         <?php endif; ?>
         
         <div id="printArea">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
           <div class="company-header">
             <div class="company-info">
               <div class="company-title">ITAL ALU</div>

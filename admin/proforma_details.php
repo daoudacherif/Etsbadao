@@ -328,6 +328,7 @@ while ($row = mysqli_fetch_assoc($itemsQuery)) {
         
         <!-- Zone d'impression -->
         <div id="printAreaProforma">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
           <!-- En-tête entreprise -->
           <div class="company-header">
             <div class="company-info">

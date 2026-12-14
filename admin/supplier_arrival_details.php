@@ -377,6 +377,7 @@ if (empty($arrivalNumber)) {
           }
         ?>
         <div id="printArea">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
           <div class="arrival-box">
             <div class="arrival-header">
               <div class="row-fluid">

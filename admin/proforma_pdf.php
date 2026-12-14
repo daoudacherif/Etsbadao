@@ -83,6 +83,7 @@ ob_start();
     </style>
 </head>
 <body>
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(240, true); ?>
     <div class="header">
         <h1>ITAL ALU</h1>
         <p>Vente Aluminium-Accessoirs Inox-Platres-Filasse</p>

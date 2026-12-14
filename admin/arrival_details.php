@@ -445,6 +445,9 @@ table tr:hover { background: #f8f9fa; }
 </div>
 
 <div class="container">
+<?php include_once __DIR__ . '/includes/print_logo.php'; ?>
+<style>.print-only-logo{display:none}@media print{.print-only-logo{display:block!important}}</style>
+<div class="print-only-logo"><?php echo baoda_logo_html(260); ?></div>
     <div class="breadcrumb">
         <a href="dashboard.php">🏠 Accueil</a> /
         <a href="arrival.php">📦 Arrivages</a> /

@@ -459,6 +459,7 @@ if ($printPaymentId > 0) {
          REÇU — montant total en grand, ventilation discrète
     ════════════════════════════════════════════════════════ -->
     <div id="printAreaReceipt">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(220); ?>
 
         <div class="company-header">
             <div class="company-title">ITAL ALU</div>

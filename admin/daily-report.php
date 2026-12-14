@@ -728,6 +728,7 @@ if ($export === 'pdf' && $dompdf_available) {
         .om-row { background-color: #fff3e0; }
         .om-total { font-weight: bold; color: #ff6600; }
     </style>
+    <?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(240, true); ?>
     <h2>Rapport Financier du <?php echo date('d/m/Y', strtotime($start)); ?> au <?php echo date('d/m/Y', strtotime($end)); ?></h2>
     <div class="summary">
         <h3>Résumé</h3>
@@ -1057,6 +1058,7 @@ if ($export === 'excel') {
 
         <div id="printArea">
             <div class="print-header">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
                 <h2>Système de Gestion d'Inventaire</h2>
                 <h3>Rapport Financier du <?php echo date('d/m/Y', strtotime($start)); ?> au <?php echo date('d/m/Y', strtotime($end)); ?></h3>
                 <p>Période : <?php echo round((strtotime($end) - strtotime($start)) / 86400); ?> jours</p>

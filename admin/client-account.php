@@ -320,6 +320,7 @@ $res = mysqli_query($con, $sql);
 
     <!-- EN-TÊTE IMPRESSION -->
     <div class="print-header">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
       <h2>LISTE DES COMPTES CLIENTS</h2>
       <p>Date d'impression : <?= date('d/m/Y H:i') ?></p>
       <?php if ($hasPeriod): ?>

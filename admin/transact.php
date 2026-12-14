@@ -909,7 +909,7 @@ function openCashReceipt(id){
         + '*{box-sizing:border-box;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}'
         + 'body{margin:0;color:#000}</style></head>'
         + '<body onload="window.print();setTimeout(function(){window.close();},700);">'
-        + el.innerHTML + '</body></html>'
+        + '<div style="text-align:center;margin-bottom:8px"><img src="'+new URL('includes/img/baoda-logo.jpeg', location.href).href+'" style="width:220px;max-width:100%"></div>' + el.innerHTML + '</body></html>'
     );
     w.document.close();
 }

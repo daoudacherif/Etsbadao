@@ -340,6 +340,7 @@ while ($row = mysqli_fetch_assoc($resDailyTotals)) {
 
     <!-- En-tête impression -->
     <div class="print-header">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
       <h2>RAPPORT DES DÉPENSES — <?php echo strtoupper($periodTitle); ?></h2>
       <p>Imprimé le : <?php echo date('d/m/Y à H:i'); ?></p>
       <?php if ($firstTransaction && $lastTransaction): ?>

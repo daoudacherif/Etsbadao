@@ -45,6 +45,7 @@ $rtype = filter_input(INPUT_POST, 'requesttype', FILTER_SANITIZE_STRING);
   </div>
 
   <div class="container-fluid" id="printableArea">
+<?php include_once __DIR__ . '/includes/print_logo.php'; echo baoda_logo_html(260); ?>
     <hr>
     <div class="widget-box">
       <div class="widget-title"><span class="icon"><i class="icon-th"></i></span>
