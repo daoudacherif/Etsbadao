@@ -1393,7 +1393,7 @@ function printReport(){
 +'.footer{text-align:center;font-size:9px;color:#aaa;border-top:1px solid #ccc;padding-top:6px;margin-top:20px}'
 +'tfoot td{border-top:2px solid #000;font-weight:700;background:#f9f9f9}'
 +'</style></head><body>'
-+'<div style="text-align:center;margin-bottom:8px"><img src="'+new URL('includes/img/baoda-logo.jpeg', location.href).href+'" style="width:220px;max-width:100%"></div>'
++'<div style="text-align:left;margin-bottom:4px"><img src="'+new URL('includes/img/baoda-logo.jpeg', location.href).href+'" style="width:95px;max-width:100%"></div>'
 +'<h1>'+CO_NAME+'</h1>'
 +'<div class="subtitle">'+CO_SUB+'</div>'
 +'<div class="subtitle" style="font-size:11px;color:#666">'+CO_ADDR+' &nbsp;|&nbsp; Tél : '+CO_TEL+'</div>'
@@ -1450,7 +1450,7 @@ function openReceipt(id){
         + '*{box-sizing:border-box;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}}'
         + 'body{margin:0;color:#000}</style></head>'
         + '<body onload="window.print();setTimeout(function(){window.close();},700);">'
-        + '<div style="text-align:center;margin-bottom:8px"><img src="'+new URL('includes/img/baoda-logo.jpeg', location.href).href+'" style="width:220px;max-width:100%"></div>' + el.innerHTML + '</body></html>'
+        + '<div style="text-align:left;margin-bottom:4px"><img src="'+new URL('includes/img/baoda-logo.jpeg', location.href).href+'" style="width:95px;max-width:100%"></div>' + el.innerHTML + '</body></html>'
     );
     w.document.close();
 }

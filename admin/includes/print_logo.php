@@ -18,7 +18,7 @@ function baoda_logo_data() {
 
 function baoda_logo_html($width = 220, $embed = false) {
     $src = $embed ? baoda_logo_data() : baoda_logo_url();
-    return '<div class="baoda-print-logo" style="text-align:center;margin:0 0 8px 0;">'
-         . '<img src="' . $src . '" alt="BAODA GROUPE" style="width:' . (int)$width . 'px;max-width:100%;height:auto;" />'
+    return '<div class="baoda-print-logo" style="text-align:left;margin:0 0 4px 0;">'
+         . '<img src="' . $src . '" alt="BAODA GROUPE" style="width:95px;max-width:100%;height:auto;" />'
          . '</div>';
 }
